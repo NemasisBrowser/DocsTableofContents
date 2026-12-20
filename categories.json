@@ -1,0 +1,1363 @@
+{
+  "schema": "creatorwizard-categories-v1",
+  "project": "DocsTableofContents",
+  "topic": "Table of contents",
+  "format": ".docx",
+  "subcategories_enabled": false,
+  "generated_at": "2026-12-20T08:09:20+00:00",
+  "categories": [
+    {
+      "name": "Document Table of Contents",
+      "slug": "Document_Table_of_Contents",
+      "path": "Document_Table_of_Contents",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Document Table of Contents - Modern",
+          "file_name": "01 - Document_Table_of_Contents_-_Modern.docx",
+          "path": "Document_Table_of_Contents/01 - Document_Table_of_Contents_-_Modern.docx"
+        },
+        {
+          "title": "Document Table of Contents - Professional",
+          "file_name": "02 - Document_Table_of_Contents_-_Professional.docx",
+          "path": "Document_Table_of_Contents/02 - Document_Table_of_Contents_-_Professional.docx"
+        },
+        {
+          "title": "Document Table of Contents - Minimal",
+          "file_name": "03 - Document_Table_of_Contents_-_Minimal.docx",
+          "path": "Document_Table_of_Contents/03 - Document_Table_of_Contents_-_Minimal.docx"
+        },
+        {
+          "title": "Document Table of Contents - Classic",
+          "file_name": "04 - Document_Table_of_Contents_-_Classic.docx",
+          "path": "Document_Table_of_Contents/04 - Document_Table_of_Contents_-_Classic.docx"
+        },
+        {
+          "title": "Document Table of Contents - Creative",
+          "file_name": "05 - Document_Table_of_Contents_-_Creative.docx",
+          "path": "Document_Table_of_Contents/05 - Document_Table_of_Contents_-_Creative.docx"
+        },
+        {
+          "title": "Document Table of Contents - Executive",
+          "file_name": "06 - Document_Table_of_Contents_-_Executive.docx",
+          "path": "Document_Table_of_Contents/06 - Document_Table_of_Contents_-_Executive.docx"
+        },
+        {
+          "title": "Document Table of Contents - Simple",
+          "file_name": "07 - Document_Table_of_Contents_-_Simple.docx",
+          "path": "Document_Table_of_Contents/07 - Document_Table_of_Contents_-_Simple.docx"
+        },
+        {
+          "title": "Document Table of Contents - Detailed",
+          "file_name": "08 - Document_Table_of_Contents_-_Detailed.docx",
+          "path": "Document_Table_of_Contents/08 - Document_Table_of_Contents_-_Detailed.docx"
+        },
+        {
+          "title": "Document Table of Contents - Elegant",
+          "file_name": "09 - Document_Table_of_Contents_-_Elegant.docx",
+          "path": "Document_Table_of_Contents/09 - Document_Table_of_Contents_-_Elegant.docx"
+        },
+        {
+          "title": "Document Table of Contents - Compact",
+          "file_name": "10 - Document_Table_of_Contents_-_Compact.docx",
+          "path": "Document_Table_of_Contents/10 - Document_Table_of_Contents_-_Compact.docx"
+        },
+        {
+          "title": "Document Table of Contents - Bold",
+          "file_name": "11 - Document_Table_of_Contents_-_Bold.docx",
+          "path": "Document_Table_of_Contents/11 - Document_Table_of_Contents_-_Bold.docx"
+        },
+        {
+          "title": "Document Table of Contents - Clean",
+          "file_name": "12 - Document_Table_of_Contents_-_Clean.docx",
+          "path": "Document_Table_of_Contents/12 - Document_Table_of_Contents_-_Clean.docx"
+        },
+        {
+          "title": "Document Table of Contents - Formal",
+          "file_name": "13 - Document_Table_of_Contents_-_Formal.docx",
+          "path": "Document_Table_of_Contents/13 - Document_Table_of_Contents_-_Formal.docx"
+        },
+        {
+          "title": "Document Table of Contents - Friendly",
+          "file_name": "14 - Document_Table_of_Contents_-_Friendly.docx",
+          "path": "Document_Table_of_Contents/14 - Document_Table_of_Contents_-_Friendly.docx"
+        },
+        {
+          "title": "Document Table of Contents - Premium",
+          "file_name": "15 - Document_Table_of_Contents_-_Premium.docx",
+          "path": "Document_Table_of_Contents/15 - Document_Table_of_Contents_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Report Table of Contents",
+      "slug": "Report_Table_of_Contents",
+      "path": "Report_Table_of_Contents",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Report Table of Contents - Modern",
+          "file_name": "01 - Report_Table_of_Contents_-_Modern.docx",
+          "path": "Report_Table_of_Contents/01 - Report_Table_of_Contents_-_Modern.docx"
+        },
+        {
+          "title": "Report Table of Contents - Professional",
+          "file_name": "02 - Report_Table_of_Contents_-_Professional.docx",
+          "path": "Report_Table_of_Contents/02 - Report_Table_of_Contents_-_Professional.docx"
+        },
+        {
+          "title": "Report Table of Contents - Minimal",
+          "file_name": "03 - Report_Table_of_Contents_-_Minimal.docx",
+          "path": "Report_Table_of_Contents/03 - Report_Table_of_Contents_-_Minimal.docx"
+        },
+        {
+          "title": "Report Table of Contents - Classic",
+          "file_name": "04 - Report_Table_of_Contents_-_Classic.docx",
+          "path": "Report_Table_of_Contents/04 - Report_Table_of_Contents_-_Classic.docx"
+        },
+        {
+          "title": "Report Table of Contents - Creative",
+          "file_name": "05 - Report_Table_of_Contents_-_Creative.docx",
+          "path": "Report_Table_of_Contents/05 - Report_Table_of_Contents_-_Creative.docx"
+        },
+        {
+          "title": "Report Table of Contents - Executive",
+          "file_name": "06 - Report_Table_of_Contents_-_Executive.docx",
+          "path": "Report_Table_of_Contents/06 - Report_Table_of_Contents_-_Executive.docx"
+        },
+        {
+          "title": "Report Table of Contents - Simple",
+          "file_name": "07 - Report_Table_of_Contents_-_Simple.docx",
+          "path": "Report_Table_of_Contents/07 - Report_Table_of_Contents_-_Simple.docx"
+        },
+        {
+          "title": "Report Table of Contents - Detailed",
+          "file_name": "08 - Report_Table_of_Contents_-_Detailed.docx",
+          "path": "Report_Table_of_Contents/08 - Report_Table_of_Contents_-_Detailed.docx"
+        },
+        {
+          "title": "Report Table of Contents - Elegant",
+          "file_name": "09 - Report_Table_of_Contents_-_Elegant.docx",
+          "path": "Report_Table_of_Contents/09 - Report_Table_of_Contents_-_Elegant.docx"
+        },
+        {
+          "title": "Report Table of Contents - Compact",
+          "file_name": "10 - Report_Table_of_Contents_-_Compact.docx",
+          "path": "Report_Table_of_Contents/10 - Report_Table_of_Contents_-_Compact.docx"
+        },
+        {
+          "title": "Report Table of Contents - Bold",
+          "file_name": "11 - Report_Table_of_Contents_-_Bold.docx",
+          "path": "Report_Table_of_Contents/11 - Report_Table_of_Contents_-_Bold.docx"
+        },
+        {
+          "title": "Report Table of Contents - Clean",
+          "file_name": "12 - Report_Table_of_Contents_-_Clean.docx",
+          "path": "Report_Table_of_Contents/12 - Report_Table_of_Contents_-_Clean.docx"
+        },
+        {
+          "title": "Report Table of Contents - Formal",
+          "file_name": "13 - Report_Table_of_Contents_-_Formal.docx",
+          "path": "Report_Table_of_Contents/13 - Report_Table_of_Contents_-_Formal.docx"
+        },
+        {
+          "title": "Report Table of Contents - Friendly",
+          "file_name": "14 - Report_Table_of_Contents_-_Friendly.docx",
+          "path": "Report_Table_of_Contents/14 - Report_Table_of_Contents_-_Friendly.docx"
+        },
+        {
+          "title": "Report Table of Contents - Premium",
+          "file_name": "15 - Report_Table_of_Contents_-_Premium.docx",
+          "path": "Report_Table_of_Contents/15 - Report_Table_of_Contents_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Book Chapter Contents",
+      "slug": "Book_Chapter_Contents",
+      "path": "Book_Chapter_Contents",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Book Chapter Contents - Modern",
+          "file_name": "01 - Book_Chapter_Contents_-_Modern.docx",
+          "path": "Book_Chapter_Contents/01 - Book_Chapter_Contents_-_Modern.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Professional",
+          "file_name": "02 - Book_Chapter_Contents_-_Professional.docx",
+          "path": "Book_Chapter_Contents/02 - Book_Chapter_Contents_-_Professional.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Minimal",
+          "file_name": "03 - Book_Chapter_Contents_-_Minimal.docx",
+          "path": "Book_Chapter_Contents/03 - Book_Chapter_Contents_-_Minimal.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Classic",
+          "file_name": "04 - Book_Chapter_Contents_-_Classic.docx",
+          "path": "Book_Chapter_Contents/04 - Book_Chapter_Contents_-_Classic.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Creative",
+          "file_name": "05 - Book_Chapter_Contents_-_Creative.docx",
+          "path": "Book_Chapter_Contents/05 - Book_Chapter_Contents_-_Creative.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Executive",
+          "file_name": "06 - Book_Chapter_Contents_-_Executive.docx",
+          "path": "Book_Chapter_Contents/06 - Book_Chapter_Contents_-_Executive.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Simple",
+          "file_name": "07 - Book_Chapter_Contents_-_Simple.docx",
+          "path": "Book_Chapter_Contents/07 - Book_Chapter_Contents_-_Simple.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Detailed",
+          "file_name": "08 - Book_Chapter_Contents_-_Detailed.docx",
+          "path": "Book_Chapter_Contents/08 - Book_Chapter_Contents_-_Detailed.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Elegant",
+          "file_name": "09 - Book_Chapter_Contents_-_Elegant.docx",
+          "path": "Book_Chapter_Contents/09 - Book_Chapter_Contents_-_Elegant.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Compact",
+          "file_name": "10 - Book_Chapter_Contents_-_Compact.docx",
+          "path": "Book_Chapter_Contents/10 - Book_Chapter_Contents_-_Compact.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Bold",
+          "file_name": "11 - Book_Chapter_Contents_-_Bold.docx",
+          "path": "Book_Chapter_Contents/11 - Book_Chapter_Contents_-_Bold.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Clean",
+          "file_name": "12 - Book_Chapter_Contents_-_Clean.docx",
+          "path": "Book_Chapter_Contents/12 - Book_Chapter_Contents_-_Clean.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Formal",
+          "file_name": "13 - Book_Chapter_Contents_-_Formal.docx",
+          "path": "Book_Chapter_Contents/13 - Book_Chapter_Contents_-_Formal.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Friendly",
+          "file_name": "14 - Book_Chapter_Contents_-_Friendly.docx",
+          "path": "Book_Chapter_Contents/14 - Book_Chapter_Contents_-_Friendly.docx"
+        },
+        {
+          "title": "Book Chapter Contents - Premium",
+          "file_name": "15 - Book_Chapter_Contents_-_Premium.docx",
+          "path": "Book_Chapter_Contents/15 - Book_Chapter_Contents_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Project Contents Page",
+      "slug": "Project_Contents_Page",
+      "path": "Project_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Project Contents Page - Modern",
+          "file_name": "01 - Project_Contents_Page_-_Modern.docx",
+          "path": "Project_Contents_Page/01 - Project_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Project Contents Page - Professional",
+          "file_name": "02 - Project_Contents_Page_-_Professional.docx",
+          "path": "Project_Contents_Page/02 - Project_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Project Contents Page - Minimal",
+          "file_name": "03 - Project_Contents_Page_-_Minimal.docx",
+          "path": "Project_Contents_Page/03 - Project_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Project Contents Page - Classic",
+          "file_name": "04 - Project_Contents_Page_-_Classic.docx",
+          "path": "Project_Contents_Page/04 - Project_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Project Contents Page - Creative",
+          "file_name": "05 - Project_Contents_Page_-_Creative.docx",
+          "path": "Project_Contents_Page/05 - Project_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Project Contents Page - Executive",
+          "file_name": "06 - Project_Contents_Page_-_Executive.docx",
+          "path": "Project_Contents_Page/06 - Project_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Project Contents Page - Simple",
+          "file_name": "07 - Project_Contents_Page_-_Simple.docx",
+          "path": "Project_Contents_Page/07 - Project_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Project Contents Page - Detailed",
+          "file_name": "08 - Project_Contents_Page_-_Detailed.docx",
+          "path": "Project_Contents_Page/08 - Project_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Project Contents Page - Elegant",
+          "file_name": "09 - Project_Contents_Page_-_Elegant.docx",
+          "path": "Project_Contents_Page/09 - Project_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Project Contents Page - Compact",
+          "file_name": "10 - Project_Contents_Page_-_Compact.docx",
+          "path": "Project_Contents_Page/10 - Project_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Project Contents Page - Bold",
+          "file_name": "11 - Project_Contents_Page_-_Bold.docx",
+          "path": "Project_Contents_Page/11 - Project_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Project Contents Page - Clean",
+          "file_name": "12 - Project_Contents_Page_-_Clean.docx",
+          "path": "Project_Contents_Page/12 - Project_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Project Contents Page - Formal",
+          "file_name": "13 - Project_Contents_Page_-_Formal.docx",
+          "path": "Project_Contents_Page/13 - Project_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Project Contents Page - Friendly",
+          "file_name": "14 - Project_Contents_Page_-_Friendly.docx",
+          "path": "Project_Contents_Page/14 - Project_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Project Contents Page - Premium",
+          "file_name": "15 - Project_Contents_Page_-_Premium.docx",
+          "path": "Project_Contents_Page/15 - Project_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Proposal Contents Page",
+      "slug": "Proposal_Contents_Page",
+      "path": "Proposal_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Proposal Contents Page - Modern",
+          "file_name": "01 - Proposal_Contents_Page_-_Modern.docx",
+          "path": "Proposal_Contents_Page/01 - Proposal_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Professional",
+          "file_name": "02 - Proposal_Contents_Page_-_Professional.docx",
+          "path": "Proposal_Contents_Page/02 - Proposal_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Minimal",
+          "file_name": "03 - Proposal_Contents_Page_-_Minimal.docx",
+          "path": "Proposal_Contents_Page/03 - Proposal_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Classic",
+          "file_name": "04 - Proposal_Contents_Page_-_Classic.docx",
+          "path": "Proposal_Contents_Page/04 - Proposal_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Creative",
+          "file_name": "05 - Proposal_Contents_Page_-_Creative.docx",
+          "path": "Proposal_Contents_Page/05 - Proposal_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Executive",
+          "file_name": "06 - Proposal_Contents_Page_-_Executive.docx",
+          "path": "Proposal_Contents_Page/06 - Proposal_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Simple",
+          "file_name": "07 - Proposal_Contents_Page_-_Simple.docx",
+          "path": "Proposal_Contents_Page/07 - Proposal_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Detailed",
+          "file_name": "08 - Proposal_Contents_Page_-_Detailed.docx",
+          "path": "Proposal_Contents_Page/08 - Proposal_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Elegant",
+          "file_name": "09 - Proposal_Contents_Page_-_Elegant.docx",
+          "path": "Proposal_Contents_Page/09 - Proposal_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Compact",
+          "file_name": "10 - Proposal_Contents_Page_-_Compact.docx",
+          "path": "Proposal_Contents_Page/10 - Proposal_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Bold",
+          "file_name": "11 - Proposal_Contents_Page_-_Bold.docx",
+          "path": "Proposal_Contents_Page/11 - Proposal_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Clean",
+          "file_name": "12 - Proposal_Contents_Page_-_Clean.docx",
+          "path": "Proposal_Contents_Page/12 - Proposal_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Formal",
+          "file_name": "13 - Proposal_Contents_Page_-_Formal.docx",
+          "path": "Proposal_Contents_Page/13 - Proposal_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Friendly",
+          "file_name": "14 - Proposal_Contents_Page_-_Friendly.docx",
+          "path": "Proposal_Contents_Page/14 - Proposal_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Proposal Contents Page - Premium",
+          "file_name": "15 - Proposal_Contents_Page_-_Premium.docx",
+          "path": "Proposal_Contents_Page/15 - Proposal_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Manual Contents Page",
+      "slug": "Manual_Contents_Page",
+      "path": "Manual_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Manual Contents Page - Modern",
+          "file_name": "01 - Manual_Contents_Page_-_Modern.docx",
+          "path": "Manual_Contents_Page/01 - Manual_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Manual Contents Page - Professional",
+          "file_name": "02 - Manual_Contents_Page_-_Professional.docx",
+          "path": "Manual_Contents_Page/02 - Manual_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Manual Contents Page - Minimal",
+          "file_name": "03 - Manual_Contents_Page_-_Minimal.docx",
+          "path": "Manual_Contents_Page/03 - Manual_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Manual Contents Page - Classic",
+          "file_name": "04 - Manual_Contents_Page_-_Classic.docx",
+          "path": "Manual_Contents_Page/04 - Manual_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Manual Contents Page - Creative",
+          "file_name": "05 - Manual_Contents_Page_-_Creative.docx",
+          "path": "Manual_Contents_Page/05 - Manual_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Manual Contents Page - Executive",
+          "file_name": "06 - Manual_Contents_Page_-_Executive.docx",
+          "path": "Manual_Contents_Page/06 - Manual_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Manual Contents Page - Simple",
+          "file_name": "07 - Manual_Contents_Page_-_Simple.docx",
+          "path": "Manual_Contents_Page/07 - Manual_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Manual Contents Page - Detailed",
+          "file_name": "08 - Manual_Contents_Page_-_Detailed.docx",
+          "path": "Manual_Contents_Page/08 - Manual_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Manual Contents Page - Elegant",
+          "file_name": "09 - Manual_Contents_Page_-_Elegant.docx",
+          "path": "Manual_Contents_Page/09 - Manual_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Manual Contents Page - Compact",
+          "file_name": "10 - Manual_Contents_Page_-_Compact.docx",
+          "path": "Manual_Contents_Page/10 - Manual_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Manual Contents Page - Bold",
+          "file_name": "11 - Manual_Contents_Page_-_Bold.docx",
+          "path": "Manual_Contents_Page/11 - Manual_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Manual Contents Page - Clean",
+          "file_name": "12 - Manual_Contents_Page_-_Clean.docx",
+          "path": "Manual_Contents_Page/12 - Manual_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Manual Contents Page - Formal",
+          "file_name": "13 - Manual_Contents_Page_-_Formal.docx",
+          "path": "Manual_Contents_Page/13 - Manual_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Manual Contents Page - Friendly",
+          "file_name": "14 - Manual_Contents_Page_-_Friendly.docx",
+          "path": "Manual_Contents_Page/14 - Manual_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Manual Contents Page - Premium",
+          "file_name": "15 - Manual_Contents_Page_-_Premium.docx",
+          "path": "Manual_Contents_Page/15 - Manual_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Course Contents Page",
+      "slug": "Course_Contents_Page",
+      "path": "Course_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Course Contents Page - Modern",
+          "file_name": "01 - Course_Contents_Page_-_Modern.docx",
+          "path": "Course_Contents_Page/01 - Course_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Course Contents Page - Professional",
+          "file_name": "02 - Course_Contents_Page_-_Professional.docx",
+          "path": "Course_Contents_Page/02 - Course_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Course Contents Page - Minimal",
+          "file_name": "03 - Course_Contents_Page_-_Minimal.docx",
+          "path": "Course_Contents_Page/03 - Course_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Course Contents Page - Classic",
+          "file_name": "04 - Course_Contents_Page_-_Classic.docx",
+          "path": "Course_Contents_Page/04 - Course_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Course Contents Page - Creative",
+          "file_name": "05 - Course_Contents_Page_-_Creative.docx",
+          "path": "Course_Contents_Page/05 - Course_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Course Contents Page - Executive",
+          "file_name": "06 - Course_Contents_Page_-_Executive.docx",
+          "path": "Course_Contents_Page/06 - Course_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Course Contents Page - Simple",
+          "file_name": "07 - Course_Contents_Page_-_Simple.docx",
+          "path": "Course_Contents_Page/07 - Course_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Course Contents Page - Detailed",
+          "file_name": "08 - Course_Contents_Page_-_Detailed.docx",
+          "path": "Course_Contents_Page/08 - Course_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Course Contents Page - Elegant",
+          "file_name": "09 - Course_Contents_Page_-_Elegant.docx",
+          "path": "Course_Contents_Page/09 - Course_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Course Contents Page - Compact",
+          "file_name": "10 - Course_Contents_Page_-_Compact.docx",
+          "path": "Course_Contents_Page/10 - Course_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Course Contents Page - Bold",
+          "file_name": "11 - Course_Contents_Page_-_Bold.docx",
+          "path": "Course_Contents_Page/11 - Course_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Course Contents Page - Clean",
+          "file_name": "12 - Course_Contents_Page_-_Clean.docx",
+          "path": "Course_Contents_Page/12 - Course_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Course Contents Page - Formal",
+          "file_name": "13 - Course_Contents_Page_-_Formal.docx",
+          "path": "Course_Contents_Page/13 - Course_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Course Contents Page - Friendly",
+          "file_name": "14 - Course_Contents_Page_-_Friendly.docx",
+          "path": "Course_Contents_Page/14 - Course_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Course Contents Page - Premium",
+          "file_name": "15 - Course_Contents_Page_-_Premium.docx",
+          "path": "Course_Contents_Page/15 - Course_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Guide Contents Page",
+      "slug": "Guide_Contents_Page",
+      "path": "Guide_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Guide Contents Page - Modern",
+          "file_name": "01 - Guide_Contents_Page_-_Modern.docx",
+          "path": "Guide_Contents_Page/01 - Guide_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Guide Contents Page - Professional",
+          "file_name": "02 - Guide_Contents_Page_-_Professional.docx",
+          "path": "Guide_Contents_Page/02 - Guide_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Guide Contents Page - Minimal",
+          "file_name": "03 - Guide_Contents_Page_-_Minimal.docx",
+          "path": "Guide_Contents_Page/03 - Guide_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Guide Contents Page - Classic",
+          "file_name": "04 - Guide_Contents_Page_-_Classic.docx",
+          "path": "Guide_Contents_Page/04 - Guide_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Guide Contents Page - Creative",
+          "file_name": "05 - Guide_Contents_Page_-_Creative.docx",
+          "path": "Guide_Contents_Page/05 - Guide_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Guide Contents Page - Executive",
+          "file_name": "06 - Guide_Contents_Page_-_Executive.docx",
+          "path": "Guide_Contents_Page/06 - Guide_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Guide Contents Page - Simple",
+          "file_name": "07 - Guide_Contents_Page_-_Simple.docx",
+          "path": "Guide_Contents_Page/07 - Guide_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Guide Contents Page - Detailed",
+          "file_name": "08 - Guide_Contents_Page_-_Detailed.docx",
+          "path": "Guide_Contents_Page/08 - Guide_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Guide Contents Page - Elegant",
+          "file_name": "09 - Guide_Contents_Page_-_Elegant.docx",
+          "path": "Guide_Contents_Page/09 - Guide_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Guide Contents Page - Compact",
+          "file_name": "10 - Guide_Contents_Page_-_Compact.docx",
+          "path": "Guide_Contents_Page/10 - Guide_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Guide Contents Page - Bold",
+          "file_name": "11 - Guide_Contents_Page_-_Bold.docx",
+          "path": "Guide_Contents_Page/11 - Guide_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Guide Contents Page - Clean",
+          "file_name": "12 - Guide_Contents_Page_-_Clean.docx",
+          "path": "Guide_Contents_Page/12 - Guide_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Guide Contents Page - Formal",
+          "file_name": "13 - Guide_Contents_Page_-_Formal.docx",
+          "path": "Guide_Contents_Page/13 - Guide_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Guide Contents Page - Friendly",
+          "file_name": "14 - Guide_Contents_Page_-_Friendly.docx",
+          "path": "Guide_Contents_Page/14 - Guide_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Guide Contents Page - Premium",
+          "file_name": "15 - Guide_Contents_Page_-_Premium.docx",
+          "path": "Guide_Contents_Page/15 - Guide_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Thesis Contents Page",
+      "slug": "Thesis_Contents_Page",
+      "path": "Thesis_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Thesis Contents Page - Modern",
+          "file_name": "01 - Thesis_Contents_Page_-_Modern.docx",
+          "path": "Thesis_Contents_Page/01 - Thesis_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Professional",
+          "file_name": "02 - Thesis_Contents_Page_-_Professional.docx",
+          "path": "Thesis_Contents_Page/02 - Thesis_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Minimal",
+          "file_name": "03 - Thesis_Contents_Page_-_Minimal.docx",
+          "path": "Thesis_Contents_Page/03 - Thesis_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Classic",
+          "file_name": "04 - Thesis_Contents_Page_-_Classic.docx",
+          "path": "Thesis_Contents_Page/04 - Thesis_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Creative",
+          "file_name": "05 - Thesis_Contents_Page_-_Creative.docx",
+          "path": "Thesis_Contents_Page/05 - Thesis_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Executive",
+          "file_name": "06 - Thesis_Contents_Page_-_Executive.docx",
+          "path": "Thesis_Contents_Page/06 - Thesis_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Simple",
+          "file_name": "07 - Thesis_Contents_Page_-_Simple.docx",
+          "path": "Thesis_Contents_Page/07 - Thesis_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Detailed",
+          "file_name": "08 - Thesis_Contents_Page_-_Detailed.docx",
+          "path": "Thesis_Contents_Page/08 - Thesis_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Elegant",
+          "file_name": "09 - Thesis_Contents_Page_-_Elegant.docx",
+          "path": "Thesis_Contents_Page/09 - Thesis_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Compact",
+          "file_name": "10 - Thesis_Contents_Page_-_Compact.docx",
+          "path": "Thesis_Contents_Page/10 - Thesis_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Bold",
+          "file_name": "11 - Thesis_Contents_Page_-_Bold.docx",
+          "path": "Thesis_Contents_Page/11 - Thesis_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Clean",
+          "file_name": "12 - Thesis_Contents_Page_-_Clean.docx",
+          "path": "Thesis_Contents_Page/12 - Thesis_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Formal",
+          "file_name": "13 - Thesis_Contents_Page_-_Formal.docx",
+          "path": "Thesis_Contents_Page/13 - Thesis_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Friendly",
+          "file_name": "14 - Thesis_Contents_Page_-_Friendly.docx",
+          "path": "Thesis_Contents_Page/14 - Thesis_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Thesis Contents Page - Premium",
+          "file_name": "15 - Thesis_Contents_Page_-_Premium.docx",
+          "path": "Thesis_Contents_Page/15 - Thesis_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Business Plan Contents Page",
+      "slug": "Business_Plan_Contents_Page",
+      "path": "Business_Plan_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Business Plan Contents Page - Modern",
+          "file_name": "01 - Business_Plan_Contents_Page_-_Modern.docx",
+          "path": "Business_Plan_Contents_Page/01 - Business_Plan_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Professional",
+          "file_name": "02 - Business_Plan_Contents_Page_-_Professional.docx",
+          "path": "Business_Plan_Contents_Page/02 - Business_Plan_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Minimal",
+          "file_name": "03 - Business_Plan_Contents_Page_-_Minimal.docx",
+          "path": "Business_Plan_Contents_Page/03 - Business_Plan_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Classic",
+          "file_name": "04 - Business_Plan_Contents_Page_-_Classic.docx",
+          "path": "Business_Plan_Contents_Page/04 - Business_Plan_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Creative",
+          "file_name": "05 - Business_Plan_Contents_Page_-_Creative.docx",
+          "path": "Business_Plan_Contents_Page/05 - Business_Plan_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Executive",
+          "file_name": "06 - Business_Plan_Contents_Page_-_Executive.docx",
+          "path": "Business_Plan_Contents_Page/06 - Business_Plan_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Simple",
+          "file_name": "07 - Business_Plan_Contents_Page_-_Simple.docx",
+          "path": "Business_Plan_Contents_Page/07 - Business_Plan_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Detailed",
+          "file_name": "08 - Business_Plan_Contents_Page_-_Detailed.docx",
+          "path": "Business_Plan_Contents_Page/08 - Business_Plan_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Elegant",
+          "file_name": "09 - Business_Plan_Contents_Page_-_Elegant.docx",
+          "path": "Business_Plan_Contents_Page/09 - Business_Plan_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Compact",
+          "file_name": "10 - Business_Plan_Contents_Page_-_Compact.docx",
+          "path": "Business_Plan_Contents_Page/10 - Business_Plan_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Bold",
+          "file_name": "11 - Business_Plan_Contents_Page_-_Bold.docx",
+          "path": "Business_Plan_Contents_Page/11 - Business_Plan_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Clean",
+          "file_name": "12 - Business_Plan_Contents_Page_-_Clean.docx",
+          "path": "Business_Plan_Contents_Page/12 - Business_Plan_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Formal",
+          "file_name": "13 - Business_Plan_Contents_Page_-_Formal.docx",
+          "path": "Business_Plan_Contents_Page/13 - Business_Plan_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Friendly",
+          "file_name": "14 - Business_Plan_Contents_Page_-_Friendly.docx",
+          "path": "Business_Plan_Contents_Page/14 - Business_Plan_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Business Plan Contents Page - Premium",
+          "file_name": "15 - Business_Plan_Contents_Page_-_Premium.docx",
+          "path": "Business_Plan_Contents_Page/15 - Business_Plan_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Handbook Contents",
+      "slug": "Handbook_Contents",
+      "path": "Handbook_Contents",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Handbook Contents - Modern",
+          "file_name": "01 - Handbook_Contents_-_Modern.docx",
+          "path": "Handbook_Contents/01 - Handbook_Contents_-_Modern.docx"
+        },
+        {
+          "title": "Handbook Contents - Professional",
+          "file_name": "02 - Handbook_Contents_-_Professional.docx",
+          "path": "Handbook_Contents/02 - Handbook_Contents_-_Professional.docx"
+        },
+        {
+          "title": "Handbook Contents - Minimal",
+          "file_name": "03 - Handbook_Contents_-_Minimal.docx",
+          "path": "Handbook_Contents/03 - Handbook_Contents_-_Minimal.docx"
+        },
+        {
+          "title": "Handbook Contents - Classic",
+          "file_name": "04 - Handbook_Contents_-_Classic.docx",
+          "path": "Handbook_Contents/04 - Handbook_Contents_-_Classic.docx"
+        },
+        {
+          "title": "Handbook Contents - Creative",
+          "file_name": "05 - Handbook_Contents_-_Creative.docx",
+          "path": "Handbook_Contents/05 - Handbook_Contents_-_Creative.docx"
+        },
+        {
+          "title": "Handbook Contents - Executive",
+          "file_name": "06 - Handbook_Contents_-_Executive.docx",
+          "path": "Handbook_Contents/06 - Handbook_Contents_-_Executive.docx"
+        },
+        {
+          "title": "Handbook Contents - Simple",
+          "file_name": "07 - Handbook_Contents_-_Simple.docx",
+          "path": "Handbook_Contents/07 - Handbook_Contents_-_Simple.docx"
+        },
+        {
+          "title": "Handbook Contents - Detailed",
+          "file_name": "08 - Handbook_Contents_-_Detailed.docx",
+          "path": "Handbook_Contents/08 - Handbook_Contents_-_Detailed.docx"
+        },
+        {
+          "title": "Handbook Contents - Elegant",
+          "file_name": "09 - Handbook_Contents_-_Elegant.docx",
+          "path": "Handbook_Contents/09 - Handbook_Contents_-_Elegant.docx"
+        },
+        {
+          "title": "Handbook Contents - Compact",
+          "file_name": "10 - Handbook_Contents_-_Compact.docx",
+          "path": "Handbook_Contents/10 - Handbook_Contents_-_Compact.docx"
+        },
+        {
+          "title": "Handbook Contents - Bold",
+          "file_name": "11 - Handbook_Contents_-_Bold.docx",
+          "path": "Handbook_Contents/11 - Handbook_Contents_-_Bold.docx"
+        },
+        {
+          "title": "Handbook Contents - Clean",
+          "file_name": "12 - Handbook_Contents_-_Clean.docx",
+          "path": "Handbook_Contents/12 - Handbook_Contents_-_Clean.docx"
+        },
+        {
+          "title": "Handbook Contents - Formal",
+          "file_name": "13 - Handbook_Contents_-_Formal.docx",
+          "path": "Handbook_Contents/13 - Handbook_Contents_-_Formal.docx"
+        },
+        {
+          "title": "Handbook Contents - Friendly",
+          "file_name": "14 - Handbook_Contents_-_Friendly.docx",
+          "path": "Handbook_Contents/14 - Handbook_Contents_-_Friendly.docx"
+        },
+        {
+          "title": "Handbook Contents - Premium",
+          "file_name": "15 - Handbook_Contents_-_Premium.docx",
+          "path": "Handbook_Contents/15 - Handbook_Contents_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Policy Contents Page",
+      "slug": "Policy_Contents_Page",
+      "path": "Policy_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Policy Contents Page - Modern",
+          "file_name": "01 - Policy_Contents_Page_-_Modern.docx",
+          "path": "Policy_Contents_Page/01 - Policy_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Policy Contents Page - Professional",
+          "file_name": "02 - Policy_Contents_Page_-_Professional.docx",
+          "path": "Policy_Contents_Page/02 - Policy_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Policy Contents Page - Minimal",
+          "file_name": "03 - Policy_Contents_Page_-_Minimal.docx",
+          "path": "Policy_Contents_Page/03 - Policy_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Policy Contents Page - Classic",
+          "file_name": "04 - Policy_Contents_Page_-_Classic.docx",
+          "path": "Policy_Contents_Page/04 - Policy_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Policy Contents Page - Creative",
+          "file_name": "05 - Policy_Contents_Page_-_Creative.docx",
+          "path": "Policy_Contents_Page/05 - Policy_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Policy Contents Page - Executive",
+          "file_name": "06 - Policy_Contents_Page_-_Executive.docx",
+          "path": "Policy_Contents_Page/06 - Policy_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Policy Contents Page - Simple",
+          "file_name": "07 - Policy_Contents_Page_-_Simple.docx",
+          "path": "Policy_Contents_Page/07 - Policy_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Policy Contents Page - Detailed",
+          "file_name": "08 - Policy_Contents_Page_-_Detailed.docx",
+          "path": "Policy_Contents_Page/08 - Policy_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Policy Contents Page - Elegant",
+          "file_name": "09 - Policy_Contents_Page_-_Elegant.docx",
+          "path": "Policy_Contents_Page/09 - Policy_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Policy Contents Page - Compact",
+          "file_name": "10 - Policy_Contents_Page_-_Compact.docx",
+          "path": "Policy_Contents_Page/10 - Policy_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Policy Contents Page - Bold",
+          "file_name": "11 - Policy_Contents_Page_-_Bold.docx",
+          "path": "Policy_Contents_Page/11 - Policy_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Policy Contents Page - Clean",
+          "file_name": "12 - Policy_Contents_Page_-_Clean.docx",
+          "path": "Policy_Contents_Page/12 - Policy_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Policy Contents Page - Formal",
+          "file_name": "13 - Policy_Contents_Page_-_Formal.docx",
+          "path": "Policy_Contents_Page/13 - Policy_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Policy Contents Page - Friendly",
+          "file_name": "14 - Policy_Contents_Page_-_Friendly.docx",
+          "path": "Policy_Contents_Page/14 - Policy_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Policy Contents Page - Premium",
+          "file_name": "15 - Policy_Contents_Page_-_Premium.docx",
+          "path": "Policy_Contents_Page/15 - Policy_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Newsletter Contents Page",
+      "slug": "Newsletter_Contents_Page",
+      "path": "Newsletter_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Newsletter Contents Page - Modern",
+          "file_name": "01 - Newsletter_Contents_Page_-_Modern.docx",
+          "path": "Newsletter_Contents_Page/01 - Newsletter_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Professional",
+          "file_name": "02 - Newsletter_Contents_Page_-_Professional.docx",
+          "path": "Newsletter_Contents_Page/02 - Newsletter_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Minimal",
+          "file_name": "03 - Newsletter_Contents_Page_-_Minimal.docx",
+          "path": "Newsletter_Contents_Page/03 - Newsletter_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Classic",
+          "file_name": "04 - Newsletter_Contents_Page_-_Classic.docx",
+          "path": "Newsletter_Contents_Page/04 - Newsletter_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Creative",
+          "file_name": "05 - Newsletter_Contents_Page_-_Creative.docx",
+          "path": "Newsletter_Contents_Page/05 - Newsletter_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Executive",
+          "file_name": "06 - Newsletter_Contents_Page_-_Executive.docx",
+          "path": "Newsletter_Contents_Page/06 - Newsletter_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Simple",
+          "file_name": "07 - Newsletter_Contents_Page_-_Simple.docx",
+          "path": "Newsletter_Contents_Page/07 - Newsletter_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Detailed",
+          "file_name": "08 - Newsletter_Contents_Page_-_Detailed.docx",
+          "path": "Newsletter_Contents_Page/08 - Newsletter_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Elegant",
+          "file_name": "09 - Newsletter_Contents_Page_-_Elegant.docx",
+          "path": "Newsletter_Contents_Page/09 - Newsletter_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Compact",
+          "file_name": "10 - Newsletter_Contents_Page_-_Compact.docx",
+          "path": "Newsletter_Contents_Page/10 - Newsletter_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Bold",
+          "file_name": "11 - Newsletter_Contents_Page_-_Bold.docx",
+          "path": "Newsletter_Contents_Page/11 - Newsletter_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Clean",
+          "file_name": "12 - Newsletter_Contents_Page_-_Clean.docx",
+          "path": "Newsletter_Contents_Page/12 - Newsletter_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Formal",
+          "file_name": "13 - Newsletter_Contents_Page_-_Formal.docx",
+          "path": "Newsletter_Contents_Page/13 - Newsletter_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Friendly",
+          "file_name": "14 - Newsletter_Contents_Page_-_Friendly.docx",
+          "path": "Newsletter_Contents_Page/14 - Newsletter_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Newsletter Contents Page - Premium",
+          "file_name": "15 - Newsletter_Contents_Page_-_Premium.docx",
+          "path": "Newsletter_Contents_Page/15 - Newsletter_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Catalog Contents Page",
+      "slug": "Catalog_Contents_Page",
+      "path": "Catalog_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Catalog Contents Page - Modern",
+          "file_name": "01 - Catalog_Contents_Page_-_Modern.docx",
+          "path": "Catalog_Contents_Page/01 - Catalog_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Professional",
+          "file_name": "02 - Catalog_Contents_Page_-_Professional.docx",
+          "path": "Catalog_Contents_Page/02 - Catalog_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Minimal",
+          "file_name": "03 - Catalog_Contents_Page_-_Minimal.docx",
+          "path": "Catalog_Contents_Page/03 - Catalog_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Classic",
+          "file_name": "04 - Catalog_Contents_Page_-_Classic.docx",
+          "path": "Catalog_Contents_Page/04 - Catalog_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Creative",
+          "file_name": "05 - Catalog_Contents_Page_-_Creative.docx",
+          "path": "Catalog_Contents_Page/05 - Catalog_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Executive",
+          "file_name": "06 - Catalog_Contents_Page_-_Executive.docx",
+          "path": "Catalog_Contents_Page/06 - Catalog_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Simple",
+          "file_name": "07 - Catalog_Contents_Page_-_Simple.docx",
+          "path": "Catalog_Contents_Page/07 - Catalog_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Detailed",
+          "file_name": "08 - Catalog_Contents_Page_-_Detailed.docx",
+          "path": "Catalog_Contents_Page/08 - Catalog_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Elegant",
+          "file_name": "09 - Catalog_Contents_Page_-_Elegant.docx",
+          "path": "Catalog_Contents_Page/09 - Catalog_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Compact",
+          "file_name": "10 - Catalog_Contents_Page_-_Compact.docx",
+          "path": "Catalog_Contents_Page/10 - Catalog_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Bold",
+          "file_name": "11 - Catalog_Contents_Page_-_Bold.docx",
+          "path": "Catalog_Contents_Page/11 - Catalog_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Clean",
+          "file_name": "12 - Catalog_Contents_Page_-_Clean.docx",
+          "path": "Catalog_Contents_Page/12 - Catalog_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Formal",
+          "file_name": "13 - Catalog_Contents_Page_-_Formal.docx",
+          "path": "Catalog_Contents_Page/13 - Catalog_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Friendly",
+          "file_name": "14 - Catalog_Contents_Page_-_Friendly.docx",
+          "path": "Catalog_Contents_Page/14 - Catalog_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Catalog Contents Page - Premium",
+          "file_name": "15 - Catalog_Contents_Page_-_Premium.docx",
+          "path": "Catalog_Contents_Page/15 - Catalog_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    },
+    {
+      "name": "Ebook Contents Page",
+      "slug": "Ebook_Contents_Page",
+      "path": "Ebook_Contents_Page",
+      "template_count": 15,
+      "subcategories": [],
+      "templates": [
+        {
+          "title": "Ebook Contents Page - Modern",
+          "file_name": "01 - Ebook_Contents_Page_-_Modern.docx",
+          "path": "Ebook_Contents_Page/01 - Ebook_Contents_Page_-_Modern.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Professional",
+          "file_name": "02 - Ebook_Contents_Page_-_Professional.docx",
+          "path": "Ebook_Contents_Page/02 - Ebook_Contents_Page_-_Professional.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Minimal",
+          "file_name": "03 - Ebook_Contents_Page_-_Minimal.docx",
+          "path": "Ebook_Contents_Page/03 - Ebook_Contents_Page_-_Minimal.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Classic",
+          "file_name": "04 - Ebook_Contents_Page_-_Classic.docx",
+          "path": "Ebook_Contents_Page/04 - Ebook_Contents_Page_-_Classic.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Creative",
+          "file_name": "05 - Ebook_Contents_Page_-_Creative.docx",
+          "path": "Ebook_Contents_Page/05 - Ebook_Contents_Page_-_Creative.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Executive",
+          "file_name": "06 - Ebook_Contents_Page_-_Executive.docx",
+          "path": "Ebook_Contents_Page/06 - Ebook_Contents_Page_-_Executive.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Simple",
+          "file_name": "07 - Ebook_Contents_Page_-_Simple.docx",
+          "path": "Ebook_Contents_Page/07 - Ebook_Contents_Page_-_Simple.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Detailed",
+          "file_name": "08 - Ebook_Contents_Page_-_Detailed.docx",
+          "path": "Ebook_Contents_Page/08 - Ebook_Contents_Page_-_Detailed.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Elegant",
+          "file_name": "09 - Ebook_Contents_Page_-_Elegant.docx",
+          "path": "Ebook_Contents_Page/09 - Ebook_Contents_Page_-_Elegant.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Compact",
+          "file_name": "10 - Ebook_Contents_Page_-_Compact.docx",
+          "path": "Ebook_Contents_Page/10 - Ebook_Contents_Page_-_Compact.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Bold",
+          "file_name": "11 - Ebook_Contents_Page_-_Bold.docx",
+          "path": "Ebook_Contents_Page/11 - Ebook_Contents_Page_-_Bold.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Clean",
+          "file_name": "12 - Ebook_Contents_Page_-_Clean.docx",
+          "path": "Ebook_Contents_Page/12 - Ebook_Contents_Page_-_Clean.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Formal",
+          "file_name": "13 - Ebook_Contents_Page_-_Formal.docx",
+          "path": "Ebook_Contents_Page/13 - Ebook_Contents_Page_-_Formal.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Friendly",
+          "file_name": "14 - Ebook_Contents_Page_-_Friendly.docx",
+          "path": "Ebook_Contents_Page/14 - Ebook_Contents_Page_-_Friendly.docx"
+        },
+        {
+          "title": "Ebook Contents Page - Premium",
+          "file_name": "15 - Ebook_Contents_Page_-_Premium.docx",
+          "path": "Ebook_Contents_Page/15 - Ebook_Contents_Page_-_Premium.docx"
+        }
+      ],
+      "design_counts": {
+        "layouts": 15,
+        "styles": 15,
+        "fonts": 15,
+        "font_colors": 15
+      }
+    }
+  ],
+  "repository": "https://github.com/NemasisBrowser/DocsTableofContents",
+  "branch": "main",
+  "platform": "github"
+}
